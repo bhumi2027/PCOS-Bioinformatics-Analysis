@@ -1,0 +1,5 @@
+# Processed Data
+
+This folder contains cleaned and processed PCOS gene expression datasets.
+
+Data preprocessing will include quality checks, sample organisation, and preparation for downstream bioinformatics analysis.
